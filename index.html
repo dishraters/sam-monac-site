@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam Monac</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a31;
+      --text: #eef2ff;
+      --muted: #a7b0c8;
+      --accent: #6ee7b7;
+      --line: rgba(255,255,255,.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #0b1020 0%, #0f172a 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 32px;
+      align-items: center;
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .photo {
+      width: 220px;
+      height: 220px;
+      border-radius: 24px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: 0 18px 40px rgba(0,0,0,.25);
+    }
+    h1 {
+      font-size: 52px;
+      line-height: 1;
+      margin: 0 0 16px;
+      letter-spacing: -0.03em;
+    }
+    .sub {
+      font-size: 22px;
+      color: var(--muted);
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: rgba(255,255,255,.03);
+    }
+    .btn.primary {
+      background: var(--accent);
+      color: #07211a;
+      border-color: transparent;
+    }
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 {
+      font-size: 15px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 16px;
+    }
+    p {
+      margin: 0 0 14px;
+      font-size: 18px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+    li { margin: 0 0 10px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+    .footer {
+      padding-top: 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    @media (max-width: 760px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .photo {
+        width: 180px;
+        height: 180px;
+      }
+      h1 { font-size: 40px; }
+      .sub { font-size: 19px; }
+      p, ul { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img class="photo" src="profile.jpg" alt="Sam Monac" />
+      <div>
+        <h1>Sam Monac</h1>
+        <div class="sub">Product and business operator with 8+ years across crypto, AI, and software — building products, scaling teams, raising capital, and turning technical complexity into clear business value.</div>
+        <div class="links">
+          <a class="btn primary" href="mailto:shmonac@gmail.com">shmonac@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/sam-monac/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="tel:+15087340851">(508) 734-0851</a>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2>About</h2>
+      <p>I’ve spent most of my career in markets and products that were early, technical, and messy. My role has usually been some mix of product leadership, execution, strategy, and communication — figuring out what matters, getting teams aligned, and helping good ideas become real businesses.</p>
+      <p>At Token Metrics, I worked across product, operations, investor relations, and research while helping scale the business to $7M+ ARR and 100K+ users. I’ve led teams, launched products, supported fundraising, and spent years working inside crypto and AI markets that move fast and punish vague thinking.</p>
+    </section>
+
+    <section>
+      <h2>What I’m good at</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Product leadership</strong>
+          Defining roadmap priorities, shaping product direction, and helping teams ship the right things.
+        </div>
+        <div class="card">
+          <strong>Cross-functional execution</strong>
+          Working across product, engineering, operations, marketing, and leadership to keep momentum real.
+        </div>
+        <div class="card">
+          <strong>Crypto and technical markets</strong>
+          Strong working knowledge of crypto infrastructure, market structure, and products that require real translation.
+        </div>
+        <div class="card">
+          <strong>Clear communication</strong>
+          Turning complicated products, markets, and decisions into language customers, investors, and operators can act on.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected experience</h2>
+      <p><strong>Token Metrics</strong> — Chief Product Officer, formerly COO / CPO and Head of Investor Relations / Research</p>
+      <ul>
+        <li>Helped scale an AI-driven crypto platform to $7M+ ARR and 100K+ users.</li>
+        <li>Led product strategy and execution across analytics, AI, and trading-related initiatives.</li>
+        <li>Supported fundraising, including a $4.5M Wefunder raise and direct investor work.</li>
+        <li>Built research, communication, and operating systems to support growth and strategic clarity.</li>
+      </ul>
+      <p style="margin-top:18px;"><strong>Panimate</strong> — Founder &amp; CEO</p>
+      <ul>
+        <li>Built a generative AI platform from concept to MVP in a zero-to-one environment.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What I’m looking for</h2>
+      <p>I’m most interested in roles where I can bring product judgment, business thinking, and execution discipline to technical companies that actually need someone to connect the dots. That could be product, growth, strategy, partnerships, or other operating roles where the work is real and the market matters.</p>
+    </section>
+
+    <div class="footer">
+      Based in the U.S. · Open to remote opportunities
+    </div>
+  </div>
+</body>
+</html>
